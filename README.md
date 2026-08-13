@@ -11,12 +11,7 @@ Cybersecurity Fundamentals
 
 
 🔐 Areas I'm Interested In:
-Cybersecurity
-Network Security
-Ethical Hacking
-Web Security
-CTFs
-Security Automation
+Cybersecurity , Network Security , Ethical Hacking , Web Security , CTFs , Security Automation
 
 
 🚀 My Current Goal :
