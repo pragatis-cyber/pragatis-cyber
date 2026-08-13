@@ -1,13 +1,6 @@
 ## Hi there 👋
 
-💻 What I'm Learning:
-C Programming
-Python
-Data Structures & Algorithms
-Linux
-Computer Networks
-Git & GitHub
-Cybersecurity Fundamentals
+💻 What I'm Learning: C Programming , Python , Data Structures & Algorithms , Linux , Computer Networks , Git & GitHub , Cybersecurity Fundamentals
 
 
 🔐 Areas I'm Interested In:
