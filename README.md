@@ -1,16 +1,27 @@
 ## Hi there 👋
 
-<!--
-**pragatis-cyber/pragatis-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 What I'm Learning:
+C Programming
+Python
+Data Structures & Algorithms
+Linux
+Computer Networks
+Git & GitHub
+Cybersecurity Fundamentals
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔐 Areas I'm Interested In:
+Cybersecurity
+Network Security
+Ethical Hacking
+Web Security
+CTFs
+Security Automation
+
+
+🚀 My Current Goal :
+Build a strong technical foundation during my first year, work on meaningful projects, participate in CTFs and open-source, and gradually prepare for cybersecurity internships.
+
+🛠️ Tech I'm Exploring
+
+C | Python | Linux | Git | GitHub | Networking
